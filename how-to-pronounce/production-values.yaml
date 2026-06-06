@@ -1,0 +1,18 @@
+ingress:
+  enabled: true
+  annotations:
+    kubernetes.io/ingress.class: nginx
+  hosts:
+    - host: elsaspeak.com
+      paths:
+        - /learn-english/how-to-pronounce
+        - /en/learn-english/how-to-pronounce
+        - /vi/learn-english/how-to-pronounce
+        - /jp/learn-english/how-to-pronounce
+
+replicaCount: 2
+
+resources:
+  requests:
+    cpu: 10m
+    memory: 200Mi

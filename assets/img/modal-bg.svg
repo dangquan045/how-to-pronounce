@@ -1,0 +1,40 @@
+<svg width="1068" height="813" viewBox="0 0 1068 813" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2849_8655)">
+<rect width="1068" height="813" rx="32" fill="white"/>
+<g opacity="0.32" filter="url(#filter0_f_2849_8655)">
+<circle cx="27" cy="39" r="140" fill="url(#paint0_linear_2849_8655)"/>
+</g>
+<g opacity="0.32" filter="url(#filter1_f_2849_8655)">
+<circle cx="1081" cy="308" r="124" fill="#2EC5CE"/>
+</g>
+<circle cx="-12.5" cy="317.5" r="50.5" fill="url(#paint1_linear_2849_8655)"/>
+<ellipse cx="1054.91" cy="15.5" rx="76.9069" ry="76.5" fill="url(#paint2_linear_2849_8655)"/>
+</g>
+<defs>
+<filter id="filter0_f_2849_8655" x="-233" y="-221" width="520" height="520" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60" result="effect1_foregroundBlur_2849_8655"/>
+</filter>
+<filter id="filter1_f_2849_8655" x="837" y="64" width="488" height="488" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60" result="effect1_foregroundBlur_2849_8655"/>
+</filter>
+<linearGradient id="paint0_linear_2849_8655" x1="302.912" y1="299.721" x2="302.912" y2="-252.102" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FC2AC2"/>
+<stop offset="1" stop-color="#FFB84E"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2849_8655" x1="-12.5" y1="274.917" x2="18.0981" y2="422.195" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C57BFF"/>
+<stop offset="1" stop-color="#454BCB"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2849_8655" x1="1008.05" y1="-5.70396" x2="1192.06" y2="146.197" gradientUnits="userSpaceOnUse">
+<stop stop-color="#71FFBB"/>
+<stop offset="0.708333" stop-color="#2CC0FF"/>
+</linearGradient>
+<clipPath id="clip0_2849_8655">
+<rect width="1068" height="813" rx="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

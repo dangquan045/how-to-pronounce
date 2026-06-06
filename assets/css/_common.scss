@@ -1,0 +1,15 @@
+.desktop {
+    display: block;
+}
+.mobile {
+    display: none !important;
+}
+@media (max-width: 992px) {
+    .desktop {
+        display: none !important;
+    }
+    .mobile {
+        display: block !important;
+    }
+}
+

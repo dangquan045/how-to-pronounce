@@ -1,0 +1,33 @@
+
+* {
+	font-family: $font-sf-pro;
+}
+*,
+::after,
+::before {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+body {
+	font-size: $document-font-size;
+	color: $color-dark;
+	margin: 0;
+}
+a,
+input,
+textarea,
+button,
+select {
+	outline: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h4,
+h6 {
+	font-weight: 600;
+}
+

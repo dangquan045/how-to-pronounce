@@ -1,0 +1,36 @@
+<svg width="375" height="519" fill="none" version="1.1" sodipodi:docname="hero-background-mobile.svg" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" inkscape:pageshadow="2" inkscape:pageopacity="0" inkscape:pagecheckerboard="0" showgrid="false" height="614" inkscape:zoom="1.356" inkscape:cx="158.543" inkscape:cy="314.874" inkscape:window-width="1878" inkscape:window-height="1043" inkscape:window-x="1578" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg1127"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M375-.342H0v520h375z" fill="url(#a)"/>
+  <g opacity=".5" transform="translate(0 -52)">
+    <rect opacity=".5" width="40.803" height="40.803" rx="6" transform="scale(.8947 1.09522) rotate(45 -321.109 136.564)" fill="url(#b)" x="0" y="0"/>
+    <path opacity=".5" d="M179.332 92.713c20.457 0 37.04-20.564 37.04-45.93S199.789.853 179.332.853c-20.456 0-37.039 20.564-37.039 45.93s16.583 45.93 37.039 45.93z" fill="url(#c)" fill-opacity=".5"/>
+    <path opacity=".2" d="M127.952 318.119c6.711 0 12.151-6.66 12.151-14.875s-5.44-14.875-12.151-14.875c-6.711 0-12.151 6.66-12.151 14.875s5.44 14.875 12.151 14.875z" fill="#db6bff"/>
+    <path d="M185.323 483.83c15.46-18.112 15.46-47.523 0-65.634l-97.962-114.76c-15.46-18.111-40.567-18.111-56.028 0-15.46 18.112-15.46 47.523 0 65.634l97.962 114.76c15.461 18.191 40.567 18.191 56.028 0z" fill="#3a4459" style="mix-blend-mode:soft-light" opacity=".4"/>
+    <rect width="110.61" height="110.61" rx="34.823" transform="scale(-.89317 1.09647) rotate(45 -136.642 130.423)" fill="#fff" x="0" y="0" style="mix-blend-mode:soft-light" opacity=".4"/>
+    <rect opacity=".3" width="22.59" height="22.59" rx="4" transform="scale(.8947 1.09522) rotate(-45 228.876 73.934)" fill="url(#d)" x="0" y="0"/>
+    <path opacity=".4" d="M344.06 490.899c31.809 0 57.595-25.787 57.595-57.596 0-31.81-25.786-57.597-57.595-57.597-31.809 0-57.595 25.787-57.595 57.597 0 31.809 25.786 57.596 57.595 57.596z" fill="url(#e)"/>
+  </g>
+  <path d="M299.26 241.437c15.461-14.795 15.461-38.822 0-53.617l-97.962-93.749c-15.46-14.795-40.567-14.795-56.027 0-15.461 14.796-15.461 38.822 0 53.618l97.962 93.748c15.46 14.861 40.567 14.861 56.027 0z" fill="#fff" transform="translate(0 -52)" style="mix-blend-mode:overlay" opacity=".25"/>
+  <defs>
+    <linearGradient id="a" x1="479.948" y1="709.617" x2="-61.2" y2="774.855" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 -52)">
+      <stop stop-color="#605AFF"/>
+      <stop offset="1" stop-color="#0F0D62"/>
+    </linearGradient>
+    <linearGradient id="b" x1="-20.402" y1="20.402" x2="65.272" y2="16.611" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF35C"/>
+      <stop offset="1" stop-color="#FF795B"/>
+    </linearGradient>
+    <linearGradient id="c" x1="252.33" y1="132.318" x2="252.33" y2="-48.718" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FC2AC2"/>
+      <stop offset="1" stop-color="#FFB84E"/>
+    </linearGradient>
+    <linearGradient id="d" x1="-.47" y1="17.177" x2="14.825" y2="1.882" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1CF0DB"/>
+      <stop offset="1" stop-color="#16ABFF"/>
+    </linearGradient>
+    <linearGradient id="e" x1="237.185" y1="335.474" x2="237.185" y2="547.11" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29F4FF"/>
+      <stop offset="1" stop-color="#5257FF"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,31 @@
+image:
+  name: registry.gitlab.com/elsacorp/infrastructure/kube-helm/master/ci:latest
+
+variables:
+  PROJECT: how-to-pronounce
+  PROJECT_PATH: argocd-apps/services/web/how-to-pronounce
+
+stages:
+  - test
+  - build
+  - patch
+
+include:
+  - template: Security/SAST.gitlab-ci.yml
+  - project: "elsacorp/infrastructure/ci-templates"
+    file:
+      - build-image.yaml
+      - patch.yaml
+
+
+build-image:
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+    - if: $CI_COMMIT_BRANCH == "staging"
+    - if: $CI_COMMIT_TAG
+
+image-updater:
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
+    - if: $CI_COMMIT_BRANCH == "staging"
+    - if: $CI_COMMIT_TAG

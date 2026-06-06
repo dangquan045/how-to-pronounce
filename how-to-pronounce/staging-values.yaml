@@ -1,0 +1,13 @@
+ingress:
+  enabled: true
+  annotations:
+    kubernetes.io/ingress.class: nginx
+  hosts:
+    - host: web-stag.elsanow.co
+      paths:
+        - /learn-english/how-to-pronounce
+        - /en/learn-english/how-to-pronounce
+        - /vi/learn-english/how-to-pronounce
+        - /jp/learn-english/how-to-pronounce
+
+overrideCmd: '["yarn", "start-staging"]'
